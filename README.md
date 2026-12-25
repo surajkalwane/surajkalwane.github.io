@@ -23,7 +23,7 @@ This site is published with GitHub Pages from the `main` branch and the reposito
 
 ## Project links
 
-- [Waymark](https://github.com/surajkalwane/waymark.)
+- [Waymark](https://github.com/surajkalwane/Waymark)
 - [CrazyLog](https://github.com/surajkalwane/Crazylog)
 - [MaxSpeak](https://github.com/surajkalwane/MaxSpeak)
 - [Cadence](https://github.com/surajkalwane/Cadence)
